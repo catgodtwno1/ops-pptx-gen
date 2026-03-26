@@ -1,0 +1,8 @@
+{
+  "name": "ops-pptx-gen-scripts",
+  "private": true,
+  "dependencies": {
+    "pptxgenjs": "^3.12.0",
+    "jsdom": "^24.0.0"
+  }
+}
